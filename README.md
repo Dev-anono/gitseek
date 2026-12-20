@@ -1,3 +1,11 @@
+# gitseek
+
+Прототип веб-интерфейса для ИИ-ревью кода.
+
+Клиент находится в [`src/react-app/`](src/react-app/), серверная часть — в [`src/worker/`](src/worker/). Ниже сохранена справка шаблона Cloudflare (React, Vite и Hono); её кнопки ведут на исходный шаблон.
+
+---
+
 # React + Vite + Hono + Cloudflare Workers
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/vite-react-template)
